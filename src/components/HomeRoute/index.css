@@ -1,0 +1,24 @@
+.home-page-container {
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  background-color: #152850;
+}
+
+.digital-card-container {
+  align-self: center;
+  padding: 30px 14px 15px 17px;
+}
+
+.home-heading {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 45px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.digital-card-image {
+  height: 400px;
+  width: 600px;
+}
